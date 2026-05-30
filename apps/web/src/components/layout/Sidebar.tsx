@@ -25,12 +25,12 @@ import { useAuthStore } from '@/stores/authStore';
 import { useThemeStore } from '@/stores/themeStore';
 import { cn } from '@/lib/utils';
 
-interface NavItem {
+export interface NavItem {
   icon: LucideIcon;
   label: string;
 }
 
-const NAV_ITEMS: NavItem[] = [
+export const NAV_ITEMS: NavItem[] = [
   { icon: TrendingUp, label: 'Markets' },
   { icon: Star, label: 'Watchlist' },
   { icon: Briefcase, label: 'Portfolio' },
@@ -165,13 +165,13 @@ export function Sidebar() {
         <button
           onClick={handleNewChat}
           className="flex items-center gap-2 outline-none"
-          aria-label="Midas home"
+          aria-label="Mr. Market home"
         >
           <span className="flex size-6 items-center justify-center rounded-md bg-foreground/10">
             <TrendingUp className="size-3.5 text-foreground" />
           </span>
           <span className="text-[13px] font-medium tracking-tight text-foreground">
-            Midas
+            Mr. Market
           </span>
         </button>
         <Button

@@ -252,6 +252,11 @@ function KeyManager({ status, onChanged, onRefresh }: KeyManagerProps) {
         <ExternalLink className="size-3.5" />
         Open OpenAI login
       </Button>
+      {redirectUri?.startsWith('http://localhost') && (
+        <p className="text-[11px] leading-5 text-muted-foreground">
+          After signing in, copy the localhost URL from the browser address bar and paste it below.
+        </p>
+      )}
 
       <div className="flex flex-col gap-1.5">
         <label className="text-[11px] text-muted-foreground" htmlFor="openai-callback">

@@ -19,7 +19,7 @@ function applyTheme(theme: Theme) {
 export const useThemeStore = create<ThemeState>()(
   persist(
     (set, get) => ({
-      theme: 'dark',
+      theme: 'light',
       setTheme: (theme) => {
         applyTheme(theme);
         set({ theme });
@@ -31,7 +31,7 @@ export const useThemeStore = create<ThemeState>()(
       },
     }),
     {
-      name: 'midas-theme',
+      name: 'mr-market-theme',
       onRehydrateStorage: () => (state) => {
         if (state) applyTheme(state.theme);
       },
@@ -42,12 +42,12 @@ export const useThemeStore = create<ThemeState>()(
 // Apply on first import (covers cold start before hydration)
 if (typeof document !== 'undefined') {
   try {
-    const persisted = localStorage.getItem('midas-theme');
+    const persisted = localStorage.getItem('mr-market-theme');
     const theme = persisted
-      ? (JSON.parse(persisted)?.state?.theme as Theme | undefined) ?? 'dark'
-      : 'dark';
+      ? (JSON.parse(persisted)?.state?.theme as Theme | undefined) ?? 'light'
+      : 'light';
     applyTheme(theme);
   } catch {
-    applyTheme('dark');
+    applyTheme('light');
   }
 }

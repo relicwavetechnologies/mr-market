@@ -54,7 +54,7 @@ export function AuthModal() {
       <DialogContent className="max-w-md gap-0 border-border/80 bg-card p-7 sm:rounded-2xl">
         <DialogHeader className="space-y-2 text-center">
           <DialogTitle className="text-center font-serif text-2xl font-normal leading-tight tracking-tight">
-            Sign in to Midas
+            Sign in to Mr. Market
           </DialogTitle>
           <DialogDescription className="text-center text-xs text-muted-foreground">
             Keep your research history available across sessions.

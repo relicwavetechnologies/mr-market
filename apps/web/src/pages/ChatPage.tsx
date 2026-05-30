@@ -45,9 +45,11 @@ export function ChatPage() {
 
   return (
     <div className="flex flex-1 flex-col overflow-hidden bg-background">
-      <header className="flex h-12 shrink-0 items-center justify-end border-b border-border/60 px-4">
-        <div className="flex items-center gap-2">
-          <AuthBanner />
+      <header className="flex min-h-12 shrink-0 items-center justify-end border-b border-border/60 px-2 py-2 sm:h-12 sm:px-4 sm:py-0">
+        <div className="flex min-w-0 flex-wrap items-center justify-end gap-1.5 sm:gap-2">
+          <div className="hidden sm:block">
+            <AuthBanner />
+          </div>
           <Button
             variant="outline"
             size="sm"
@@ -80,7 +82,7 @@ export function ChatPage() {
             conversationId={id}
           />
           <p className="mt-1.5 text-center text-[10px] leading-tight text-muted-foreground/80">
-            Midas is AI and can make mistakes. Verify before acting — not investment advice.
+            Mr. Market is AI and can make mistakes. Verify before acting — not investment advice.
           </p>
         </div>
       </div>
