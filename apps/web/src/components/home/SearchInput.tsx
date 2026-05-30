@@ -174,7 +174,9 @@ export function SearchInput({
         </div>
 
         <div className="flex min-w-0 flex-1 items-center justify-end gap-1">
-          <ContextIndicator conversationId={conversationId} currentInput={value} />
+          <div className="hidden sm:block">
+            <ContextIndicator conversationId={conversationId} currentInput={value} />
+          </div>
 
           <DropdownMenu>
             <DropdownMenuTrigger asChild>

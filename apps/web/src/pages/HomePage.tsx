@@ -16,13 +16,15 @@ export function HomePage() {
 
   return (
     <div className="flex min-h-0 flex-1 flex-col overflow-y-auto bg-background">
-      <header className="flex h-12 shrink-0 items-center justify-end border-b border-border/40 px-4">
-        <AuthBanner />
+      <header className="flex h-12 shrink-0 items-center justify-end border-b border-border/40 px-3 sm:px-4">
+        <div className="hidden sm:block">
+          <AuthBanner />
+        </div>
       </header>
-      <div className="flex flex-1 flex-col items-center justify-center px-6 pb-32 pt-16">
+      <div className="flex flex-1 flex-col items-center justify-center px-4 pb-24 pt-10 sm:px-6 sm:pb-32 sm:pt-16">
         <div className="w-full max-w-[720px]">
-          <h1 className="mb-8 text-center font-serif text-[68px] font-normal leading-none tracking-[-0.03em] text-foreground sm:text-[80px]">
-            Midas
+          <h1 className="mb-8 text-center font-serif text-5xl font-normal leading-none text-foreground sm:text-[80px]">
+            Mr. Market
           </h1>
 
           <ToastIsland />
@@ -31,7 +33,7 @@ export function HomePage() {
           </div>
 
           <p className="mb-4 mt-1.5 text-center text-[10px] leading-tight text-muted-foreground/80">
-            Midas is AI and can make mistakes. Verify before acting — not investment advice.
+            Mr. Market is AI and can make mistakes. Verify before acting — not investment advice.
           </p>
 
           <SuggestionChips onChipClick={handleSubmit} />

@@ -123,15 +123,15 @@ export function ContextIndicator({
       variant="ghost"
       size="sm"
       className={cn(
-        'h-7 gap-1.5 rounded-full px-2 text-xs font-medium',
+        'h-7 gap-0 rounded-full px-2 text-xs font-medium sm:gap-1.5',
         tone.className,
       )}
       aria-label="Context usage"
     >
       {error ? (
-        <AlertTriangle className="size-3.5" />
+        <AlertTriangle className="hidden size-3.5 sm:block" />
       ) : (
-        <Brain className="size-3.5" />
+        <Brain className="hidden size-3.5 sm:block" />
       )}
       <span>{Math.max(0, Math.round(info.usage_pct))}%</span>
     </Button>
